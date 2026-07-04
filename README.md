@@ -147,7 +147,7 @@ brute-force-detection-lab/
 ## 👨‍💻 About
 
 **Tren Patterson**  
-Cybersecurity Student — Bellevue University (Expected 2026)  
+B.S. Cybersecurity — Bellevue University, May 2026
 Transitioning into SOC / Security Analyst roles  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/tren-patterson-b7a3b48b)
